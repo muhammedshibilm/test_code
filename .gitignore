@@ -1,5 +1,5 @@
 .env
 env
-test
-midnight
+test.py
+midnight.py
 *log
