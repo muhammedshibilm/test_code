@@ -1,0 +1,8 @@
+services:
+  pythonscript:
+    build: .      
+    container_name: packet_missing_handler-python_writer
+    restart: unless-stopped        
+    volumes:
+      - /home/icfoss/Desktop/datalogger/python_writer/logs:/app/logs    
+    
